@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invitation au cabinet</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7fa;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+        .email-container {
+            max-width: 600px;
+            margin: 40px auto;
+            background: #ffffff;
+            border: 1px solid #e1e8ed;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .email-header {
+            background: linear-gradient(135deg, #00B9E8 0%, #0099cc 100%);
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        .email-header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: 600;
+        }
+        .email-body {
+            padding: 40px 30px;
+        }
+        .email-body p {
+            margin: 0 0 15px;
+            font-size: 15px;
+            color: #444;
+        }
+        .email-body strong {
+            color: #00B9E8;
+            font-weight: 600;
+        }
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            color: #fff;
+            background: linear-gradient(135deg, #00B9E8 0%, #0099cc 100%);
+            text-decoration: none;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            background: linear-gradient(135deg, #0099cc 0%, #007aa3 100%);
+            box-shadow: 0 4px 12px rgba(0, 185, 232, 0.4);
+        }
+        .info-box {
+            background: #f8f9fa;
+            border-left: 4px solid #00B9E8;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .email-footer {
+            background: #f8f9fa;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+            color: #6c757d;
+            border-top: 1px solid #e1e8ed;
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <div class="email-header">
+            <div class="logo">{{ cabinet_name }}</div>
+            <h1>🎉 Invitation à notre plateforme</h1>
+        </div>
+        <div class="email-body">
+            <p>Bonjour <strong>{{ client_name }}</strong>,</p>
+            
+            <p>Nous sommes ravis de vous informer que vous avez été invité à rejoindre la plateforme du cabinet <strong>{{ cabinet_name }}</strong>.</p>
+            
+            <div class="info-box">
+                <p style="margin: 0;">
+                    <strong>📌 Prochaines étapes :</strong><br>
+                    Cliquez sur le bouton ci-dessous pour créer votre compte et accéder à votre espace client sécurisé.
+                </p>
+            </div>
+            
+            <p style="text-align: center;">
+                <a href="https://votre-domaine.com/auth/register?email={{ client_email }}&cabinet={{ cabinet_name }}" class="btn">
+                    ✨ Créer mon compte
+                </a>
+            </p>
+            
+            <p style="margin-top: 30px; font-size: 14px; color: #6c757d;">
+                Avec notre plateforme, vous pourrez :
+            </p>
+            <ul style="color: #6c757d; font-size: 14px;">
+                <li>📊 Consulter vos documents comptables en temps réel</li>
+                <li>💼 Gérer vos factures et devis</li>
+                <li>📈 Suivre votre trésorerie</li>
+                <li>💬 Communiquer directement avec votre comptable</li>
+            </ul>
+            
+            <p style="margin-top: 20px;">
+                Si vous avez des questions ou besoin d'assistance, n'hésitez pas à nous contacter.
+            </p>
+            
+            <p style="margin-top: 30px; font-size: 14px; color: #6c757d;">
+                Cordialement,<br>
+                <strong>L'équipe {{ cabinet_name }}</strong>
+            </p>
+        </div>
+        <div class="email-footer">
+            <p style="margin: 0 0 10px;">
+                &copy; 2025 {{ cabinet_name }}. Tous droits réservés.
+            </p>
+            <p style="margin: 0; font-size: 12px;">
+                Cet email a été envoyé à {{ client_email }}<br>
+                Si vous n'avez pas demandé cette invitation, vous pouvez ignorer cet email.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

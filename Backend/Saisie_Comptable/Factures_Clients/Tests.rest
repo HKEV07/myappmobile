@@ -1,0 +1,2 @@
+Get https://lcaidevclariswa02.azurewebsites.net/Ventes/get_ventes/?entreprise_id=66
+Accept: application/json

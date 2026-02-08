@@ -1,0 +1,7 @@
+from .get_fournisseurs import GetFournisseursAPIView
+from .add_fournisseur import CreateFournisseurAPIView
+from .get_fournisseur_by_id import GetFournisseurAPIView
+from .update_fournisseur import UpdateFournisseurAPIView
+from .delete_fournisseur import DeleteFournisseurAPIView
+from .get_fournisseurs_stats import FournisseursStatsAPIView
+from .get_categories import FournisseursCategoriesAPIView

@@ -1,0 +1,967 @@
+INFO 2026-02-05 16:39:08,694 autoreload 75670 132966873261888 Watching for file changes with StatReloader
+ERROR 2026-02-05 16:39:27,553 log 75670 132966167602880 Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+ERROR 2026-02-05 16:39:27,593 log 75670 132966175995584 Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+WARNING 2026-02-05 16:39:28,229 basehttp 75670 132966167602880 "GET /api/csrf/ HTTP/1.1" 400 94012
+WARNING 2026-02-05 16:39:28,274 basehttp 75670 132966175995584 "POST /api/logout/ HTTP/1.1" 400 94031
+ERROR 2026-02-05 16:39:28,840 log 75670 132966175995584 Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+WARNING 2026-02-05 16:39:29,430 basehttp 75670 132966175995584 "GET /api/csrf/ HTTP/1.1" 400 94012
+ERROR 2026-02-05 16:39:38,216 log 75670 132966167602880 Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+ERROR 2026-02-05 16:39:38,274 log 75670 132966175995584 Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+WARNING 2026-02-05 16:39:38,878 basehttp 75670 132966167602880 "GET /api/csrf/ HTTP/1.1" 400 94012
+WARNING 2026-02-05 16:39:38,922 basehttp 75670 132966175995584 "GET /api/csrf/ HTTP/1.1" 400 94012
+ERROR 2026-02-05 16:39:38,980 log 75670 132966175995584 Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+WARNING 2026-02-05 16:39:39,557 basehttp 75670 132966175995584 "POST /api/login/ HTTP/1.1" 400 94019
+ERROR 2026-02-05 16:39:39,667 log 75670 132966175995584 Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+WARNING 2026-02-05 16:39:40,270 basehttp 75670 132966175995584 "GET /api/csrf/ HTTP/1.1" 400 94012
+INFO 2026-02-05 16:40:14,922 autoreload 75670 132966873261888 /home/hkev/newversion/Backend/config/settings.py changed, reloading.
+INFO 2026-02-05 16:40:17,783 autoreload 76772 138554730321728 Watching for file changes with StatReloader
+INFO 2026-02-05 16:40:27,609 autoreload 77159 140439154067264 Watching for file changes with StatReloader
+ERROR 2026-02-05 16:40:43,068 log 77159 140438447539904 Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+ERROR 2026-02-05 16:40:43,077 log 77159 140438455932608 Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+WARNING 2026-02-05 16:40:43,705 basehttp 77159 140438447539904 "GET /api/csrf/ HTTP/1.1" 400 94058
+WARNING 2026-02-05 16:40:43,752 basehttp 77159 140438455932608 "GET /api/csrf/ HTTP/1.1" 400 94058
+ERROR 2026-02-05 16:40:43,846 log 77159 140438455932608 Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+WARNING 2026-02-05 16:40:44,521 basehttp 77159 140438455932608 "POST /api/login/ HTTP/1.1" 400 94065
+ERROR 2026-02-05 16:40:44,677 log 77159 140438455932608 Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/newversion/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '10.0.2.2:8000'. You may need to add '10.0.2.2' to ALLOWED_HOSTS.
+WARNING 2026-02-05 16:40:45,254 basehttp 77159 140438455932608 "GET /api/csrf/ HTTP/1.1" 400 94058
+INFO 2026-02-05 16:41:29,661 autoreload 77159 140439154067264 /home/hkev/newversion/Backend/config/settings.py changed, reloading.
+INFO 2026-02-05 16:41:32,195 autoreload 78159 129166219102016 Watching for file changes with StatReloader
+INFO 2026-02-05 16:41:42,649 autoreload 78493 136729583408960 Watching for file changes with StatReloader
+INFO 2026-02-05 16:41:55,771 basehttp 78493 136728891840192 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 16:41:55,817 basehttp 78493 136728883447488 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 16:41:56,826 basehttp 78493 136728891840192 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-05 16:41:57,249 basehttp 78493 136728891840192 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 16:41:57,550 basehttp 78493 136728883447488 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-05 16:41:58,058 basehttp 78493 136728796980928 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-05 16:41:58,102 basehttp 78493 136728805373632 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-05 16:42:03,062 basehttp 78493 136728891840192 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+WARNING 2026-02-05 16:42:04,380 log 78493 136728891840192 Not Found: /Facturations/Devis/591/get_pdf/
+WARNING 2026-02-05 16:42:04,381 basehttp 78493 136728891840192 "GET /Facturations/Devis/591/get_pdf/?entreprise_id=343 HTTP/1.1" 404 63
+INFO 2026-02-05 16:42:07,875 basehttp 78493 136728891840192 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+WARNING 2026-02-05 16:42:09,046 log 78493 136728891840192 Not Found: /Facturations/Devis/591/get_pdf/
+WARNING 2026-02-05 16:42:09,048 basehttp 78493 136728891840192 "GET /Facturations/Devis/591/get_pdf/?entreprise_id=343 HTTP/1.1" 404 63
+INFO 2026-02-05 16:42:14,734 basehttp 78493 136728891840192 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-05 16:42:15,769 basehttp 78493 136728891840192 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-05 16:46:18,917 autoreload 82932 124520275412800 Watching for file changes with StatReloader
+INFO 2026-02-05 16:47:17,714 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 16:47:17,714 basehttp 82932 124519568590528 "POST /api/logout/ HTTP/1.1" 200 53
+INFO 2026-02-05 16:47:17,949 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 16:47:31,931 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 16:47:33,137 basehttp 82932 124519568590528 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-05 16:47:33,497 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 16:47:33,787 basehttp 82932 124519568590528 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-05 16:47:34,332 basehttp 82932 124519482123968 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-05 16:47:34,383 basehttp 82932 124519490516672 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-05 16:47:48,549 basehttp 82932 124519576983232 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+WARNING 2026-02-05 16:47:49,928 log 82932 124519576983232 Not Found: /Facturations/Devis/591/get_pdf/
+WARNING 2026-02-05 16:47:49,930 basehttp 82932 124519576983232 "GET /Facturations/Devis/591/get_pdf/?entreprise_id=343 HTTP/1.1" 404 63
+INFO 2026-02-05 16:51:39,049 basehttp 82932 124519576983232 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+INFO 2026-02-05 16:57:55,850 basehttp 82932 124519576983232 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+INFO 2026-02-05 16:57:57,112 basehttp 82932 124519576983232 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+INFO 2026-02-05 16:58:16,911 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 16:58:17,344 basehttp 82932 124519490516672 "POST /api/logout/ HTTP/1.1" 200 53
+INFO 2026-02-05 16:58:17,444 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 16:58:27,809 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 16:58:28,557 basehttp 82932 124519490516672 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-05 16:58:28,950 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 16:58:29,376 basehttp 82932 124519490516672 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-05 16:58:29,651 basehttp 82932 124519482123968 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-05 16:58:29,767 basehttp 82932 124519568590528 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-05 16:58:36,249 basehttp 82932 124519576983232 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+INFO 2026-02-05 16:58:37,713 basehttp 82932 124519576983232 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+INFO 2026-02-05 17:03:17,422 basehttp 82932 124519490516672 "POST /api/logout/ HTTP/1.1" 200 53
+INFO 2026-02-05 17:03:17,424 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:03:17,639 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:03:24,603 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:03:25,362 basehttp 82932 124519490516672 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-05 17:03:25,725 basehttp 82932 124519576983232 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:03:26,077 basehttp 82932 124519490516672 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-05 17:03:26,159 basehttp 82932 124519568590528 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-05 17:03:26,213 basehttp 82932 124519482123968 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-05 17:03:41,933 basehttp 82932 124519576983232 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+INFO 2026-02-05 17:03:44,415 basehttp 82932 124519576983232 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+INFO 2026-02-05 17:03:46,547 basehttp 82932 124519576983232 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+INFO 2026-02-05 17:03:47,560 basehttp 82932 124519576983232 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+INFO 2026-02-05 17:08:11,173 autoreload 82932 124520275412800 /home/hkev/ClarisApp/Backend/Facturations/Devis/views/get_devis_pdf_urls.py changed, reloading.
+INFO 2026-02-05 17:08:14,302 autoreload 96178 130601805608768 Watching for file changes with StatReloader
+INFO 2026-02-05 17:08:29,786 autoreload 96178 130601805608768 /home/hkev/ClarisApp/Backend/Facturations/Devis/views/get_devis_pdf_urls.py changed, reloading.
+INFO 2026-02-05 17:08:32,655 autoreload 96440 130457060583232 Watching for file changes with StatReloader
+INFO 2026-02-05 17:08:56,924 basehttp 96440 130456363202240 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+WARNING 2026-02-05 17:08:57,343 log 96440 130456363202240 Not Found: /Facturations/Devis/591/get_pdf/
+WARNING 2026-02-05 17:08:57,345 basehttp 96440 130456363202240 "GET /Facturations/Devis/591/get_pdf/?entreprise_id=343 HTTP/1.1" 404 63
+INFO 2026-02-05 17:08:58,816 basehttp 96440 130456363202240 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+WARNING 2026-02-05 17:09:00,309 log 96440 130456363202240 Not Found: /Facturations/Devis/591/get_pdf/
+WARNING 2026-02-05 17:09:00,309 basehttp 96440 130456363202240 "GET /Facturations/Devis/591/get_pdf/?entreprise_id=343 HTTP/1.1" 404 63
+INFO 2026-02-05 17:09:09,375 autoreload 97061 127238480156480 Watching for file changes with StatReloader
+INFO 2026-02-05 17:09:16,767 basehttp 97061 127237782722240 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:09:16,780 basehttp 97061 127237774329536 "POST /api/logout/ HTTP/1.1" 200 53
+INFO 2026-02-05 17:09:16,844 basehttp 97061 127237782722240 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:09:23,559 basehttp 97061 127237782722240 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:09:24,285 basehttp 97061 127237774329536 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-05 17:09:24,835 basehttp 97061 127237782722240 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:09:25,218 basehttp 97061 127237774329536 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-05 17:09:25,759 basehttp 97061 127237755446976 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-05 17:09:25,803 basehttp 97061 127237763839680 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-05 17:09:29,293 basehttp 97061 127237782722240 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+WARNING 2026-02-05 17:09:30,599 log 97061 127237782722240 Not Found: /Facturations/Devis/591/get_pdf/
+WARNING 2026-02-05 17:09:30,600 basehttp 97061 127237782722240 "GET /Facturations/Devis/591/get_pdf/?entreprise_id=343 HTTP/1.1" 404 63
+INFO 2026-02-05 17:09:48,798 autoreload 97061 127238480156480 /home/hkev/ClarisApp/Backend/Facturations/Devis/views/get_devis_pdf_urls.py changed, reloading.
+INFO 2026-02-05 17:09:51,775 autoreload 97541 140186353145664 Watching for file changes with StatReloader
+INFO 2026-02-05 17:10:19,228 basehttp 97541 140185656358592 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+INFO 2026-02-05 17:10:29,915 basehttp 97541 140185656358592 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+INFO 2026-02-05 17:11:15,399 autoreload 97541 140186353145664 /home/hkev/ClarisApp/Backend/Facturations/Devis/views/get_devis_pdf.py changed, reloading.
+INFO 2026-02-05 17:11:18,307 autoreload 98682 129190227863360 Watching for file changes with StatReloader
+WARNING 2026-02-05 17:12:20,350 log 98682 129189531350720 Not Found: /Facturations/Devis/591/get_pdf/
+WARNING 2026-02-05 17:12:20,351 basehttp 98682 129189531350720 "GET /Facturations/Devis/591/get_pdf/?entreprise_id=343 HTTP/1.1" 404 63
+INFO 2026-02-05 17:12:24,899 basehttp 98682 129189531350720 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:12:25,369 basehttp 98682 129189519812288 "POST /api/logout/ HTTP/1.1" 200 53
+INFO 2026-02-05 17:12:25,445 basehttp 98682 129189531350720 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:12:35,817 basehttp 98682 129189531350720 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:12:36,551 basehttp 98682 129189519812288 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-05 17:12:36,935 basehttp 98682 129189531350720 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:12:37,206 basehttp 98682 129189519812288 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-05 17:12:37,761 basehttp 98682 129189511419584 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-05 17:12:37,811 basehttp 98682 129189503026880 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-05 17:13:02,154 basehttp 98682 129189531350720 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+WARNING 2026-02-05 17:13:03,387 log 98682 129189531350720 Not Found: /Facturations/Devis/591/get_pdf/
+WARNING 2026-02-05 17:13:03,387 basehttp 98682 129189531350720 "GET /Facturations/Devis/591/get_pdf/?entreprise_id=343 HTTP/1.1" 404 63
+INFO 2026-02-05 17:13:54,276 basehttp 98682 129189531350720 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+WARNING 2026-02-05 17:14:18,808 log 98682 129189531350720 Not Found: /Facturations/Devis/591/get_pdf/
+WARNING 2026-02-05 17:14:18,809 basehttp 98682 129189531350720 "GET /Facturations/Devis/591/get_pdf/?entreprise_id=343 HTTP/1.1" 404 63
+INFO 2026-02-05 17:14:50,461 basehttp 98682 129189531350720 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-05 17:14:51,648 basehttp 98682 129189531350720 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-05 17:17:11,790 basehttp 98682 129189494634176 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:17:11,819 basehttp 98682 129189486241472 "OPTIONS /api/profile/ HTTP/1.1" 200 0
+WARNING 2026-02-05 17:17:11,843 log 98682 129189494634176 Forbidden: /api/profile/
+WARNING 2026-02-05 17:17:11,846 basehttp 98682 129189494634176 "GET /api/profile/ HTTP/1.1" 403 58
+INFO 2026-02-05 17:17:32,912 basehttp 98682 129189494634176 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-05 17:17:32,920 basehttp 98682 129189486241472 "OPTIONS /api/profile/ HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:33,347 basehttp 98682 129189494634176 "GET /api/profile/ HTTP/1.1" 200 341
+INFO 2026-02-05 17:17:33,401 basehttp 98682 129189486241472 "OPTIONS /api/entreprise_info/343/ HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:33,407 basehttp 98682 129189486241472 "OPTIONS /Facturations/Payments/get_cheques_traites/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:33,410 basehttp 98682 129189477848768 "OPTIONS /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:33,414 basehttp 98682 129189477848768 "OPTIONS /api/Banque/afficher_mouvements/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:33,416 basehttp 98682 129188992382656 "OPTIONS /Facturations/Clients/get_clients/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:33,416 basehttp 98682 129188983989952 "OPTIONS /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:33,419 basehttp 98682 129188975597248 "OPTIONS /Ventes/get_ventes/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:33,425 basehttp 98682 129188992382656 "OPTIONS /api/get_relives/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:33,428 basehttp 98682 129188967204544 "OPTIONS /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:33,729 basehttp 98682 129189494634176 "GET /api/entreprise_info/343/ HTTP/1.1" 200 317
+INFO 2026-02-05 17:17:34,096 basehttp 98682 129188950419136 "GET /Facturations/Clients/get_clients/?entreprise_id=343 HTTP/1.1" 200 347
+INFO 2026-02-05 17:17:34,156 basehttp 98682 129188942026432 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-05 17:17:34,200 basehttp 98682 129188958811840 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+INFO 2026-02-05 17:17:34,245 basehttp 98682 129189494634176 "GET /Facturations/Payments/get_cheques_traites/?entreprise_id=343 HTTP/1.1" 200 330
+INFO 2026-02-05 17:17:34,463 basehttp 98682 129188447119040 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 793
+INFO 2026-02-05 17:17:34,508 basehttp 98682 129188455511744 "GET /Ventes/get_ventes/?entreprise_id=343 HTTP/1.1" 200 1033
+INFO 2026-02-05 17:17:34,749 basehttp 98682 129188950419136 "GET /api/Banque/afficher_mouvements/?entreprise_id=343 HTTP/1.1" 200 2004
+INFO 2026-02-05 17:17:34,797 basehttp 98682 129188942026432 "GET /api/get_relives/?entreprise_id=343 HTTP/1.1" 200 749
+INFO 2026-02-05 17:17:38,767 basehttp 98682 129188942026432 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-05 17:17:38,774 basehttp 98682 129188992382656 "OPTIONS /api/profile/ HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,179 basehttp 98682 129188942026432 "GET /api/profile/ HTTP/1.1" 200 341
+INFO 2026-02-05 17:17:39,300 basehttp 98682 129188992382656 "OPTIONS /api/entreprise_info/343/ HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,300 basehttp 98682 129188967204544 "OPTIONS /Facturations/Clients/get_clients/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,315 basehttp 98682 129188992382656 "OPTIONS /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,318 basehttp 98682 129188967204544 "OPTIONS /api/get_relives/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,301 basehttp 98682 129189486241472 "OPTIONS /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,301 basehttp 98682 129188975597248 "OPTIONS /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,300 basehttp 98682 129189477848768 "OPTIONS /Facturations/Payments/get_cheques_traites/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,301 basehttp 98682 129188983989952 "OPTIONS /Ventes/get_ventes/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,329 basehttp 98682 129188983989952 "OPTIONS /api/Banque/afficher_mouvements/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,668 basehttp 98682 129188983989952 "OPTIONS /api/dashboard/repartition_charges/?entreprise_id=343&period=historic HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,671 basehttp 98682 129188967204544 "OPTIONS /api/dashboard/chiffre_affaires/?email=benaaitona%40gmail.com&date_debut=2026-01-01&date_fin=2026-02-05&entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,676 basehttp 98682 129188992382656 "OPTIONS /api/dashboard/repartition_charges/?entreprise_id=343&period=historic HTTP/1.1" 200 0
+INFO 2026-02-05 17:17:39,677 basehttp 98682 129188455511744 "GET /Facturations/Clients/get_clients/?entreprise_id=343 HTTP/1.1" 200 347
+INFO 2026-02-05 17:17:39,697 basehttp 98682 129188942026432 "GET /api/entreprise_info/343/ HTTP/1.1" 200 317
+INFO 2026-02-05 17:17:39,743 basehttp 98682 129188447119040 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-05 17:17:39,789 basehttp 98682 129188958811840 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 351
+INFO 2026-02-05 17:17:39,845 basehttp 98682 129189494634176 "GET /Facturations/Payments/get_cheques_traites/?entreprise_id=343 HTTP/1.1" 200 330
+INFO 2026-02-05 17:17:40,017 basehttp 98682 129188950419136 "GET /Ventes/get_ventes/?entreprise_id=343 HTTP/1.1" 200 1029
+INFO 2026-02-05 17:17:40,061 basehttp 98682 129188942026432 "GET /api/get_relives/?entreprise_id=343 HTTP/1.1" 200 749
+WARNING 2026-02-05 17:17:40,111 log 98682 129188958811840 Not Found: /Prestations/commentaires/unread-count/
+WARNING 2026-02-05 17:17:40,112 basehttp 98682 129188958811840 "GET /Prestations/commentaires/unread-count/ HTTP/1.1" 404 4408
+INFO 2026-02-05 17:17:40,302 basehttp 98682 129188455511744 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 797
+INFO 2026-02-05 17:17:40,385 basehttp 98682 129188942026432 "GET /Facturations/Stock/get_derniers_mouvements/?entreprise_id=343 HTTP/1.1" 200 17
+INFO 2026-02-05 17:17:40,436 basehttp 98682 129189494634176 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-05 17:17:40,488 basehttp 98682 129188447119040 "GET /api/Banque/afficher_mouvements/?entreprise_id=343 HTTP/1.1" 200 2004
+INFO 2026-02-05 17:17:40,536 basehttp 98682 129188958811840 "GET /Facturations/Stock/get_statistiques/?entreprise_id=343 HTTP/1.1" 200 163
+INFO 2026-02-05 17:17:40,578 basehttp 98682 129188950419136 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-05 17:17:40,647 basehttp 98682 129188455511744 "GET /api/get_last_releves/?entreprise_id=343 HTTP/1.1" 200 174
+INFO 2026-02-05 17:17:40,737 basehttp 98682 129189494634176 "GET /api/get_role?user_id=402&entreprise_id=343 HTTP/1.1" 301 0
+INFO 2026-02-05 17:17:40,781 basehttp 98682 129188942026432 "GET /api/Banque/get_bank_stats/?entreprise_id=343 HTTP/1.1" 200 70
+WARNING 2026-02-05 17:17:40,929 log 98682 129188455511744 Not Found: /Prestations/commentaires/unread-count/
+WARNING 2026-02-05 17:17:40,935 basehttp 98682 129188455511744 "GET /Prestations/commentaires/unread-count/ HTTP/1.1" 404 4408
+INFO 2026-02-05 17:17:40,978 basehttp 98682 129188447119040 "GET /api/dashboard/repartition_charges/?entreprise_id=343&period=historic HTTP/1.1" 200 104
+INFO 2026-02-05 17:17:41,035 basehttp 98682 129188950419136 "GET /api/dashboard/repartition_charges/?entreprise_id=343&period=historic HTTP/1.1" 200 104
+INFO 2026-02-05 17:17:41,264 basehttp 98682 129188455511744 "GET /Facturations/Stock/get_statistiques/?entreprise_id=343 HTTP/1.1" 200 163
+INFO 2026-02-05 17:17:41,348 basehttp 98682 129188958811840 "GET /api/dashboard/chiffre_affaires/?email=benaaitona%40gmail.com&date_debut=2026-01-01&date_fin=2026-02-05&entreprise_id=343 HTTP/1.1" 200 193
+INFO 2026-02-05 17:17:41,393 basehttp 98682 129188950419136 "GET /api/get_last_releves/?entreprise_id=343 HTTP/1.1" 200 174
+INFO 2026-02-05 17:17:41,437 basehttp 98682 129188942026432 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-05 17:17:41,484 basehttp 98682 129189494634176 "GET /Facturations/Stock/get_derniers_mouvements/?entreprise_id=343 HTTP/1.1" 200 17
+INFO 2026-02-05 17:17:41,529 basehttp 98682 129188447119040 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-05 17:17:41,579 basehttp 98682 129188455511744 "GET /api/get_role/?user_id=402&entreprise_id=343 HTTP/1.1" 200 19
+INFO 2026-02-05 17:17:41,704 basehttp 98682 129188958811840 "GET /api/Banque/get_bank_stats/?entreprise_id=343 HTTP/1.1" 200 70
+INFO 2026-02-05 17:17:42,423 basehttp 98682 129188958811840 "GET /api/entreprises/?email=benaaitona%40gmail.com HTTP/1.1" 200 303
+INFO 2026-02-05 17:17:42,790 basehttp 98682 129188958811840 "GET /api/entreprise/343/details/?email=benaaitona%40gmail.com HTTP/1.1" 200 331
+INFO 2026-02-05 17:17:42,900 basehttp 98682 129188455511744 "GET /api/entreprises/?email=benaaitona%40gmail.com HTTP/1.1" 200 303
+INFO 2026-02-05 17:17:46,060 basehttp 98682 129188455511744 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+INFO 2026-02-05 17:17:46,104 basehttp 98682 129188958811840 "GET /api/user-entreprise-info/?user_id=402 HTTP/1.1" 200 342
+INFO 2026-02-05 17:17:46,390 basehttp 98682 129188447119040 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+WARNING 2026-02-05 17:17:47,205 log 98682 129188447119040 Not Found: /Facturations/Devis/591/pdf-status/
+WARNING 2026-02-05 17:17:47,207 basehttp 98682 129188447119040 "GET /Facturations/Devis/591/pdf-status/?entreprise_id=343 HTTP/1.1" 404 92
+INFO 2026-02-05 17:17:47,336 basehttp 98682 129188958811840 "GET /Facturations/Payments/get_payments_devis/591/ HTTP/1.1" 200 104
+INFO 2026-02-05 17:17:55,669 basehttp 98682 129188958811840 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-05 17:17:56,816 basehttp 98682 129188958811840 "GET /Facturations/Payments/get_payments_facture/FT-202602-001/?entreprise_id=343 HTTP/1.1" 200 163
+WARNING 2026-02-05 17:17:58,310 log 98682 129188958811840 Not Found: /Facturations/Factures/467/pdf/
+WARNING 2026-02-05 17:17:58,311 basehttp 98682 129188958811840 "GET /Facturations/Factures/467/pdf/?entreprise_id=343 HTTP/1.1" 404 62
+INFO 2026-02-05 17:18:27,724 basehttp 98682 129188958811840 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+INFO 2026-02-05 17:18:27,767 basehttp 98682 129188447119040 "GET /api/user-entreprise-info/?user_id=402 HTTP/1.1" 200 342
+INFO 2026-02-05 17:18:28,039 basehttp 98682 129188455511744 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+INFO 2026-02-05 17:18:30,424 basehttp 98682 129188455511744 "GET /Facturations/Clients/get_clients/?entreprise_id=343 HTTP/1.1" 200 347
+INFO 2026-02-05 17:18:30,471 basehttp 98682 129188447119040 "GET /Facturations/Stock/get_produits/?entreprise_id=343&search= HTTP/1.1" 200 15
+INFO 2026-02-05 17:18:30,516 basehttp 98682 129188958811840 "GET /Facturations/Templates/343/ HTTP/1.1" 200 41
+WARNING 2026-02-05 17:18:30,559 log 98682 129188942026432 Not Found: /api/343/get_logo/
+WARNING 2026-02-05 17:18:30,560 basehttp 98682 129188942026432 "GET /api/343/get_logo/ HTTP/1.1" 404 51
+INFO 2026-02-05 17:18:30,604 basehttp 98682 129188950419136 "GET /api/user-entreprise-info/?user_id=402 HTTP/1.1" 200 342
+INFO 2026-02-05 17:18:30,652 basehttp 98682 129189494634176 "GET /Facturations/Devis/last-number/?entreprise_id=343 HTTP/1.1" 200 106
+INFO 2026-02-05 17:18:30,839 basehttp 98682 129188958811840 "GET /Facturations/Templates/default/343/ HTTP/1.1" 200 89
+INFO 2026-02-05 17:18:35,696 basehttp 98682 129188958811840 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-05 17:18:38,730 basehttp 98682 129188958811840 "POST /Facturations/Devis/create_devis/ HTTP/1.1" 201 165
+INFO 2026-02-05 17:18:39,990 basehttp 98682 129189494634176 "GET /api/user-entreprise-info/?user_id=402 HTTP/1.1" 200 342
+INFO 2026-02-05 17:18:40,035 basehttp 98682 129188958811840 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+INFO 2026-02-05 17:18:40,412 basehttp 98682 129189494634176 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+WARNING 2026-02-05 17:18:50,754 log 98682 129189494634176 Not Found: /Facturations/Devis/591/pdf-status/
+WARNING 2026-02-05 17:18:50,791 basehttp 98682 129189494634176 "GET /Facturations/Devis/591/pdf-status/?entreprise_id=343 HTTP/1.1" 404 92
+INFO 2026-02-05 17:18:50,905 basehttp 98682 129188958811840 "GET /Facturations/Payments/get_payments_devis/591/ HTTP/1.1" 200 104
+INFO 2026-02-05 17:18:52,994 basehttp 98682 129188992382656 "OPTIONS /Facturations/Devis/592/pdf-status/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-05 17:18:53,084 basehttp 98682 129188992382656 "OPTIONS /Facturations/Payments/get_payments_devis/592/ HTTP/1.1" 200 0
+INFO 2026-02-05 17:18:53,470 basehttp 98682 129189494634176 "GET /Facturations/Payments/get_payments_devis/592/ HTTP/1.1" 200 104
+INFO 2026-02-05 17:18:53,751 basehttp 98682 129188958811840 "GET /Facturations/Devis/592/pdf-status/?entreprise_id=343 HTTP/1.1" 200 125
+WARNING 2026-02-05 17:18:54,064 log 98682 129188958811840 Not Found: /Facturations/Devis/592/get_pdf/
+WARNING 2026-02-05 17:18:54,065 basehttp 98682 129188958811840 "GET /Facturations/Devis/592/get_pdf/?entreprise_id=343 HTTP/1.1" 404 63
+INFO 2026-02-05 17:19:02,041 basehttp 98682 129188958811840 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-05 17:19:03,176 basehttp 98682 129188958811840 "GET /Facturations/Payments/get_payments_facture/FT-202602-001/?entreprise_id=343 HTTP/1.1" 200 163
+WARNING 2026-02-05 17:19:03,475 log 98682 129188958811840 Not Found: /Facturations/Factures/467/pdf/
+WARNING 2026-02-05 17:19:03,477 basehttp 98682 129188958811840 "GET /Facturations/Factures/467/pdf/?entreprise_id=343 HTTP/1.1" 404 62
+INFO 2026-02-05 17:19:13,335 basehttp 98682 129188958811840 "GET /Facturations/Payments/get_payments_facture/FT-202602-001/?entreprise_id=343 HTTP/1.1" 200 163
+INFO 2026-02-06 14:47:00,225 autoreload 31483 123185418778432 Watching for file changes with StatReloader
+INFO 2026-02-06 14:48:39,079 basehttp 31483 123184721426112 "GET /api/csrf/ HTTP/1.1" 200 115
+WARNING 2026-02-06 14:48:39,248 log 31483 123184721426112 Not Found: /api/validate-token/
+WARNING 2026-02-06 14:48:39,248 basehttp 31483 123184721426112 "GET /api/validate-token/ HTTP/1.1" 404 17466
+INFO 2026-02-06 14:48:39,299 basehttp 31483 123184721426112 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 14:49:37,985 basehttp 31483 123184721426112 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 14:49:39,451 basehttp 31483 123184709887680 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-06 14:49:40,639 basehttp 31483 123184721426112 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 14:49:40,730 basehttp 31483 123184709887680 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 131
+INFO 2026-02-06 14:49:41,067 basehttp 31483 123184628102848 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-06 14:49:41,156 basehttp 31483 123184619710144 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-06 14:49:47,449 basehttp 31483 123184721426112 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 57
+INFO 2026-02-06 14:49:53,646 basehttp 31483 123184721426112 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 14:49:57,839 basehttp 31483 123184721426112 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-06 14:50:01,295 basehttp 31483 123184721426112 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 14:50:02,371 basehttp 31483 123184721426112 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-06 15:21:24,587 basehttp 31483 123184721426112 "GET /api/csrf/ HTTP/1.1" 200 115
+WARNING 2026-02-06 15:21:24,847 log 31483 123184619710144 Not Found: /api/validate-token/
+WARNING 2026-02-06 15:21:24,847 basehttp 31483 123184619710144 "GET /api/validate-token/ HTTP/1.1" 404 17466
+INFO 2026-02-06 15:21:25,178 basehttp 31483 123184721426112 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 15:21:50,593 basehttp 31483 123184721426112 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 15:21:52,492 basehttp 31483 123184619710144 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-06 15:21:53,486 basehttp 31483 123184721426112 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 15:21:53,650 basehttp 31483 123184619710144 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 131
+INFO 2026-02-06 15:21:53,893 basehttp 31483 123184628102848 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-06 15:21:53,979 basehttp 31483 123184709887680 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+WARNING 2026-02-06 15:22:00,298 log 31483 123184721426112 Not Found: /Relives_bancaires/get_relives/
+WARNING 2026-02-06 15:22:00,299 basehttp 31483 123184721426112 "GET /Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 4401
+INFO 2026-02-06 15:22:08,466 basehttp 31483 123184721426112 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 789
+INFO 2026-02-06 15:23:59,844 autoreload 31483 123185418778432 /home/hkev/ClarisApp/Backend/Relives_bancaires/views/get_relives.py changed, reloading.
+INFO 2026-02-06 15:24:05,912 autoreload 50801 139167602501440 Watching for file changes with StatReloader
+INFO 2026-02-06 15:24:37,109 autoreload 50801 139167602501440 /home/hkev/ClarisApp/Backend/Ventes/views/get_ventes.py changed, reloading.
+INFO 2026-02-06 15:24:40,346 autoreload 51145 126717895190336 Watching for file changes with StatReloader
+INFO 2026-02-06 15:24:56,587 autoreload 51145 126717895190336 /home/hkev/ClarisApp/Backend/Achats/views/get_achats.py changed, reloading.
+INFO 2026-02-06 15:25:00,046 autoreload 51346 134970897180480 Watching for file changes with StatReloader
+INFO 2026-02-06 15:26:00,039 autoreload 51346 134970897180480 /home/hkev/ClarisApp/Backend/Ventes/views/get_ventes.py changed, reloading.
+INFO 2026-02-06 15:26:02,896 autoreload 51857 133591317464896 Watching for file changes with StatReloader
+INFO 2026-02-06 15:26:37,535 basehttp 51857 133590620264128 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 793
+INFO 2026-02-06 15:26:46,651 basehttp 51857 133590620264128 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 793
+INFO 2026-02-06 15:27:34,339 basehttp 51857 133590620264128 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 793
+WARNING 2026-02-06 15:27:45,131 log 51857 133590620264128 Not Found: /Relives_bancaires/get_relives/
+WARNING 2026-02-06 15:27:45,132 basehttp 51857 133590620264128 "GET /Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 4401
+INFO 2026-02-06 15:37:34,718 basehttp 51857 133590620264128 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 789
+INFO 2026-02-06 15:37:42,078 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 57
+INFO 2026-02-06 15:37:46,421 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 15:37:47,693 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-06 15:37:50,342 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 15:37:51,595 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-06 15:39:28,541 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 15:39:52,702 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-06 15:40:40,704 basehttp 51857 133590609774272 "GET /api/csrf/ HTTP/1.1" 200 115
+WARNING 2026-02-06 15:40:40,751 log 51857 133590620264128 Not Found: /api/validate-token/
+WARNING 2026-02-06 15:40:40,754 basehttp 51857 133590620264128 "GET /api/validate-token/ HTTP/1.1" 404 17466
+INFO 2026-02-06 15:40:41,231 basehttp 51857 133590620264128 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 15:41:00,283 basehttp 51857 133590620264128 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 15:41:00,974 basehttp 51857 133590609774272 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-06 15:41:01,328 basehttp 51857 133590620264128 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 15:41:01,799 basehttp 51857 133590609774272 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-06 15:41:02,332 basehttp 51857 133590520161984 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-06 15:41:02,377 basehttp 51857 133590528554688 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 131
+INFO 2026-02-06 15:41:08,171 basehttp 51857 133590620264128 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 789
+INFO 2026-02-06 15:41:14,445 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 57
+INFO 2026-02-06 15:41:20,119 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 15:41:21,589 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-06 15:41:28,246 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 15:41:44,185 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-06 15:41:54,466 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 15:44:35,883 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 15:44:45,283 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 57
+INFO 2026-02-06 15:45:51,411 basehttp 51857 133590511769280 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 15:45:51,430 basehttp 51857 133590503376576 "OPTIONS /api/profile/ HTTP/1.1" 200 0
+WARNING 2026-02-06 15:45:51,436 log 51857 133590511769280 Forbidden: /api/profile/
+WARNING 2026-02-06 15:45:51,437 basehttp 51857 133590511769280 "GET /api/profile/ HTTP/1.1" 403 58
+INFO 2026-02-06 15:46:08,693 basehttp 51857 133590503376576 "OPTIONS /api/login/ HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:09,936 basehttp 51857 133590511769280 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-06 15:46:09,967 basehttp 51857 133590503376576 "OPTIONS /api/profile/ HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:10,398 basehttp 51857 133590511769280 "GET /api/profile/ HTTP/1.1" 200 341
+INFO 2026-02-06 15:46:10,429 basehttp 51857 133590503376576 "OPTIONS /api/entreprise_info/343/ HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:10,439 basehttp 51857 133590528554688 "OPTIONS /Facturations/Payments/get_cheques_traites/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:10,443 basehttp 51857 133590503376576 "OPTIONS /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:10,446 basehttp 51857 133590520161984 "OPTIONS /Facturations/Clients/get_clients/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:10,454 basehttp 51857 133590520161984 "OPTIONS /api/get_relives/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:10,455 basehttp 51857 133590528554688 "OPTIONS /api/Banque/afficher_mouvements/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:10,455 basehttp 51857 133590609774272 "OPTIONS /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:10,458 basehttp 51857 133590494983872 "OPTIONS /Ventes/get_ventes/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:10,461 basehttp 51857 133590486591168 "OPTIONS /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:10,780 basehttp 51857 133590511769280 "GET /api/entreprise_info/343/ HTTP/1.1" 200 317
+INFO 2026-02-06 15:46:11,120 basehttp 51857 133590511769280 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 57
+INFO 2026-02-06 15:46:11,177 basehttp 51857 133589924574912 "GET /Facturations/Clients/get_clients/?entreprise_id=343 HTTP/1.1" 200 347
+INFO 2026-02-06 15:46:11,234 basehttp 51857 133589916182208 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 15:46:11,319 basehttp 51857 133590478198464 "GET /Facturations/Payments/get_cheques_traites/?entreprise_id=343 HTTP/1.1" 200 330
+INFO 2026-02-06 15:46:11,694 basehttp 51857 133589899396800 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 789
+INFO 2026-02-06 15:46:11,754 basehttp 51857 133589907789504 "GET /Ventes/get_ventes/?entreprise_id=343 HTTP/1.1" 200 1033
+INFO 2026-02-06 15:46:11,866 basehttp 51857 133590511769280 "GET /api/Banque/afficher_mouvements/?entreprise_id=343 HTTP/1.1" 200 2004
+INFO 2026-02-06 15:46:11,951 basehttp 51857 133589924574912 "GET /api/get_relives/?entreprise_id=343 HTTP/1.1" 200 753
+INFO 2026-02-06 15:46:13,259 basehttp 51857 133590520161984 "OPTIONS /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,263 basehttp 51857 133590528554688 "OPTIONS /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,269 basehttp 51857 133590520161984 "OPTIONS /Facturations/Stock/get_derniers_mouvements/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,272 basehttp 51857 133590503376576 "OPTIONS /Facturations/Stock/get_statistiques/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,282 basehttp 51857 133590486591168 "OPTIONS /api/get_last_releves/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,285 basehttp 51857 133590528554688 "OPTIONS /api/Banque/get_bank_stats/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,295 basehttp 51857 133590503376576 "OPTIONS /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,295 basehttp 51857 133590609774272 "OPTIONS /Facturations/Stock/get_statistiques/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,297 basehttp 51857 133590494983872 "OPTIONS /Facturations/Stock/get_derniers_mouvements/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,299 basehttp 51857 133590486591168 "OPTIONS /api/get_last_releves/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,307 basehttp 51857 133590609774272 "OPTIONS /api/Banque/get_bank_stats/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,307 basehttp 51857 133590494983872 "OPTIONS /api/get_role?user_id=402&entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,319 basehttp 51857 133590520161984 "OPTIONS /api/dashboard/repartition_charges/?entreprise_id=343&period=historic HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,329 basehttp 51857 133590528554688 "OPTIONS /api/dashboard/chiffre_affaires/?email=benaaitona%40gmail.com&date_debut=2026-01-01&date_fin=2026-02-06&entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:13,341 basehttp 51857 133590503376576 "OPTIONS /api/dashboard/repartition_charges/?entreprise_id=343&period=historic HTTP/1.1" 200 0
+WARNING 2026-02-06 15:46:13,522 log 51857 133589924574912 Not Found: /Prestations/commentaires/unread-count/
+WARNING 2026-02-06 15:46:13,523 basehttp 51857 133589924574912 "GET /Prestations/commentaires/unread-count/ HTTP/1.1" 404 4408
+INFO 2026-02-06 15:46:13,582 basehttp 51857 133590478198464 "GET /api/get_last_releves/?entreprise_id=343 HTTP/1.1" 200 174
+INFO 2026-02-06 15:46:13,628 basehttp 51857 133589899396800 "GET /Facturations/Stock/get_statistiques/?entreprise_id=343 HTTP/1.1" 200 163
+INFO 2026-02-06 15:46:13,678 basehttp 51857 133589916182208 "GET /Facturations/Stock/get_derniers_mouvements/?entreprise_id=343 HTTP/1.1" 200 17
+INFO 2026-02-06 15:46:13,827 basehttp 51857 133589907789504 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-06 15:46:13,858 basehttp 51857 133590511769280 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 131
+INFO 2026-02-06 15:46:13,901 basehttp 51857 133589924574912 "GET /api/Banque/get_bank_stats/?entreprise_id=343 HTTP/1.1" 200 70
+INFO 2026-02-06 15:46:13,948 basehttp 51857 133589899396800 "GET /api/get_role?user_id=402&entreprise_id=343 HTTP/1.1" 301 0
+INFO 2026-02-06 15:46:13,970 basehttp 51857 133590503376576 "OPTIONS /api/get_role/?user_id=402&entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:14,011 basehttp 51857 133590478198464 "GET /api/dashboard/repartition_charges/?entreprise_id=343&period=historic HTTP/1.1" 200 104
+WARNING 2026-02-06 15:46:14,119 log 51857 133590511769280 Not Found: /Prestations/commentaires/unread-count/
+WARNING 2026-02-06 15:46:14,120 basehttp 51857 133590511769280 "GET /Prestations/commentaires/unread-count/ HTTP/1.1" 404 4408
+INFO 2026-02-06 15:46:14,216 basehttp 51857 133589924574912 "GET /api/get_last_releves/?entreprise_id=343 HTTP/1.1" 200 174
+INFO 2026-02-06 15:46:14,262 basehttp 51857 133589907789504 "GET /api/dashboard/repartition_charges/?entreprise_id=343&period=historic HTTP/1.1" 200 104
+INFO 2026-02-06 15:46:14,319 basehttp 51857 133590478198464 "GET /Facturations/Stock/get_derniers_mouvements/?entreprise_id=343 HTTP/1.1" 200 17
+INFO 2026-02-06 15:46:14,428 basehttp 51857 133589916182208 "GET /api/dashboard/chiffre_affaires/?email=benaaitona%40gmail.com&date_debut=2026-01-01&date_fin=2026-02-06&entreprise_id=343 HTTP/1.1" 200 193
+INFO 2026-02-06 15:46:14,616 basehttp 51857 133589907789504 "GET /api/Banque/get_bank_stats/?entreprise_id=343 HTTP/1.1" 200 70
+INFO 2026-02-06 15:46:14,661 basehttp 51857 133590478198464 "GET /api/get_role/?user_id=402&entreprise_id=343 HTTP/1.1" 200 19
+INFO 2026-02-06 15:46:14,715 basehttp 51857 133589899396800 "GET /Facturations/Stock/get_statistiques/?entreprise_id=343 HTTP/1.1" 200 163
+INFO 2026-02-06 15:46:14,759 basehttp 51857 133590511769280 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-06 15:46:14,784 basehttp 51857 133590503376576 "OPTIONS /api/entreprises/?email=benaaitona%40gmail.com HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:14,804 basehttp 51857 133589924574912 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 131
+INFO 2026-02-06 15:46:15,164 basehttp 51857 133589899396800 "GET /api/entreprises/?email=benaaitona%40gmail.com HTTP/1.1" 200 303
+INFO 2026-02-06 15:46:15,258 basehttp 51857 133590503376576 "OPTIONS /api/entreprise/343/details/?email=benaaitona%40gmail.com HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:15,594 basehttp 51857 133589899396800 "GET /api/entreprise/343/details/?email=benaaitona%40gmail.com HTTP/1.1" 200 331
+INFO 2026-02-06 15:46:15,647 basehttp 51857 133589924574912 "GET /api/entreprises/?email=benaaitona%40gmail.com HTTP/1.1" 200 303
+INFO 2026-02-06 15:46:16,210 basehttp 51857 133590503376576 "OPTIONS /api/user-entreprise-info/?user_id=402 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:16,477 basehttp 51857 133589924574912 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+INFO 2026-02-06 15:46:16,538 basehttp 51857 133589899396800 "GET /api/user-entreprise-info/?user_id=402 HTTP/1.1" 200 342
+INFO 2026-02-06 15:46:18,012 basehttp 51857 133590503376576 "OPTIONS /Facturations/Clients/get_clients/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:18,013 basehttp 51857 133590520161984 "OPTIONS /Facturations/Templates/343/ HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:18,013 basehttp 51857 133590528554688 "OPTIONS /Facturations/Stock/get_produits/?entreprise_id=343&search= HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:18,033 basehttp 51857 133590520161984 "OPTIONS /Facturations/Devis/last-number/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:18,033 basehttp 51857 133590528554688 "OPTIONS /api/343/get_logo/ HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:18,290 basehttp 51857 133589899396800 "GET /Facturations/Stock/get_produits/?entreprise_id=343&search= HTTP/1.1" 200 15
+INFO 2026-02-06 15:46:18,337 basehttp 51857 133590511769280 "GET /Facturations/Templates/343/ HTTP/1.1" 200 41
+INFO 2026-02-06 15:46:18,372 basehttp 51857 133590528554688 "OPTIONS /Facturations/Templates/default/343/ HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:18,381 basehttp 51857 133589924574912 "GET /Facturations/Clients/get_clients/?entreprise_id=343 HTTP/1.1" 200 347
+INFO 2026-02-06 15:46:18,426 basehttp 51857 133589907789504 "GET /Facturations/Devis/last-number/?entreprise_id=343 HTTP/1.1" 200 99
+INFO 2026-02-06 15:46:18,471 basehttp 51857 133590478198464 "GET /api/user-entreprise-info/?user_id=402 HTTP/1.1" 200 342
+WARNING 2026-02-06 15:46:18,518 log 51857 133589916182208 Not Found: /api/343/get_logo/
+WARNING 2026-02-06 15:46:18,520 basehttp 51857 133589916182208 "GET /api/343/get_logo/ HTTP/1.1" 404 51
+INFO 2026-02-06 15:46:18,696 basehttp 51857 133590511769280 "GET /Facturations/Templates/default/343/ HTTP/1.1" 200 89
+INFO 2026-02-06 15:46:25,971 basehttp 51857 133590511769280 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 15:46:25,993 basehttp 51857 133590528554688 "OPTIONS /Facturations/Devis/create_devis/ HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:28,661 basehttp 51857 133590511769280 "POST /Facturations/Devis/create_devis/ HTTP/1.1" 201 165
+INFO 2026-02-06 15:46:29,709 basehttp 51857 133589916182208 "GET /api/user-entreprise-info/?user_id=402 HTTP/1.1" 200 342
+INFO 2026-02-06 15:46:29,753 basehttp 51857 133590511769280 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+INFO 2026-02-06 15:46:30,068 basehttp 51857 133589916182208 "GET /Facturations/Devis/get_pdf_urls/?entreprise_id=343 HTTP/1.1" 200 75
+INFO 2026-02-06 15:46:31,151 basehttp 51857 133590528554688 "OPTIONS /Facturations/Devis/635/pdf-status/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:31,187 basehttp 51857 133590528554688 "OPTIONS /Facturations/Payments/get_payments_devis/635/ HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:31,609 basehttp 51857 133590511769280 "GET /Facturations/Payments/get_payments_devis/635/ HTTP/1.1" 200 104
+INFO 2026-02-06 15:46:31,825 basehttp 51857 133589916182208 "GET /Facturations/Devis/635/pdf-status/?entreprise_id=343 HTTP/1.1" 200 360
+INFO 2026-02-06 15:46:37,013 basehttp 51857 133589916182208 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-06 15:46:37,607 basehttp 51857 133590528554688 "OPTIONS /Facturations/Payments/get_payments_facture/FT-202602-001/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:38,021 basehttp 51857 133589916182208 "GET /Facturations/Payments/get_payments_facture/FT-202602-001/?entreprise_id=343 HTTP/1.1" 200 163
+WARNING 2026-02-06 15:46:38,324 log 51857 133589916182208 Not Found: /Facturations/Factures/467/pdf/
+WARNING 2026-02-06 15:46:38,327 basehttp 51857 133589916182208 "GET /Facturations/Factures/467/pdf/?entreprise_id=343 HTTP/1.1" 404 62
+INFO 2026-02-06 15:46:46,205 basehttp 51857 133589916182208 "GET /Facturations/Payments/get_payments_facture/FT-202602-001/?entreprise_id=343 HTTP/1.1" 200 163
+INFO 2026-02-06 15:46:48,460 basehttp 51857 133590528554688 "OPTIONS /Facturations/Factures/467/delete/ HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:48,878 basehttp 51857 133589916182208 "DELETE /Facturations/Factures/467/delete/ HTTP/1.1" 200 86
+INFO 2026-02-06 15:46:52,991 basehttp 51857 133590503376576 "OPTIONS /Facturations/Factures/last_number/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 15:46:52,991 basehttp 51857 133590511769280 "OPTIONS /api/user-entreprise-info?user_id=402 HTTP/1.1" 200 0
+WARNING 2026-02-06 15:46:53,608 log 51857 133590494983872 Not Found: /api/stock/produits
+WARNING 2026-02-06 15:46:53,611 basehttp 51857 133590494983872 "GET /api/stock/produits?entreprise_id=343 HTTP/1.1" 404 17482
+INFO 2026-02-06 15:46:53,658 basehttp 51857 133590478198464 "GET /api/user-entreprise-info?user_id=402 HTTP/1.1" 301 0
+INFO 2026-02-06 15:46:53,703 basehttp 51857 133590520161984 "GET /Facturations/Stock/get_produits/?entreprise_id=343&search= HTTP/1.1" 200 15
+INFO 2026-02-06 15:46:53,746 basehttp 51857 133590486591168 "GET /Facturations/Clients/get_clients/?entreprise_id=343 HTTP/1.1" 200 347
+WARNING 2026-02-06 15:46:53,791 log 51857 133590609774272 Not Found: /api/343/get_logo/
+WARNING 2026-02-06 15:46:53,792 basehttp 51857 133590609774272 "GET /api/343/get_logo/ HTTP/1.1" 404 51
+INFO 2026-02-06 15:46:53,835 basehttp 51857 133590528554688 "GET /Facturations/Templates/343/ HTTP/1.1" 200 41
+INFO 2026-02-06 15:46:53,900 basehttp 51857 133590494983872 "GET /Facturations/Factures/last_number/?entreprise_id=343 HTTP/1.1" 200 151
+INFO 2026-02-06 15:46:54,020 basehttp 51857 133590486591168 "GET /Facturations/Clients/get_clients/?entreprise_id=343 HTTP/1.1" 200 347
+INFO 2026-02-06 15:46:54,063 basehttp 51857 133590520161984 "GET /api/user-entreprise-info/?user_id=402 HTTP/1.1" 200 342
+INFO 2026-02-06 15:46:54,180 basehttp 51857 133590528554688 "GET /Facturations/Templates/default/343/ HTTP/1.1" 200 89
+WARNING 2026-02-06 15:46:54,313 log 51857 133590478198464 Not Found: /api/stock/produits
+WARNING 2026-02-06 15:46:54,314 basehttp 51857 133590478198464 "GET /api/stock/produits?entreprise_id=343 HTTP/1.1" 404 17482
+INFO 2026-02-06 15:47:11,648 basehttp 51857 133590511769280 "OPTIONS /Facturations/Factures/create/ HTTP/1.1" 200 0
+INFO 2026-02-06 15:47:12,119 basehttp 51857 133590528554688 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 69
+INFO 2026-02-06 15:47:13,196 basehttp 51857 133590478198464 "POST /Facturations/Factures/create/ HTTP/1.1" 201 197
+INFO 2026-02-06 15:47:13,210 basehttp 51857 133590511769280 "OPTIONS /Facturations/Factures/pdf-status/a003ec26-a4df-4b98-90d5-b3d75c7acbc0/ HTTP/1.1" 200 0
+INFO 2026-02-06 15:47:14,028 basehttp 51857 133590478198464 "GET /Facturations/Factures/pdf-status/a003ec26-a4df-4b98-90d5-b3d75c7acbc0/ HTTP/1.1" 200 402
+INFO 2026-02-06 15:47:14,987 basehttp 51857 133590478198464 "GET /Facturations/Factures/pdf-status/a003ec26-a4df-4b98-90d5-b3d75c7acbc0/ HTTP/1.1" 200 402
+INFO 2026-02-06 15:47:16,475 basehttp 51857 133590478198464 "GET /Facturations/Factures/pdf-status/a003ec26-a4df-4b98-90d5-b3d75c7acbc0/ HTTP/1.1" 200 402
+INFO 2026-02-06 15:47:18,656 basehttp 51857 133590478198464 "GET /Facturations/Payments/get_payments_facture/FT-202602-001/?entreprise_id=343 HTTP/1.1" 200 163
+INFO 2026-02-06 15:47:41,756 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 15:47:43,951 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 15:48:01,467 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 15:48:03,174 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 673
+INFO 2026-02-06 15:50:02,340 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 669
+INFO 2026-02-06 15:57:54,453 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 15:58:08,200 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 15:58:09,782 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 15:58:24,397 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 15:58:25,980 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 669
+INFO 2026-02-06 15:59:15,750 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 15:59:17,335 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 298
+INFO 2026-02-06 16:03:25,320 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 16:03:27,011 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 673
+INFO 2026-02-06 16:08:34,397 basehttp 51857 133590620264128 "GET /api/csrf/ HTTP/1.1" 200 115
+WARNING 2026-02-06 16:08:34,564 log 51857 133590503376576 Not Found: /api/validate-token/
+WARNING 2026-02-06 16:08:34,567 basehttp 51857 133590503376576 "GET /api/validate-token/ HTTP/1.1" 404 17466
+INFO 2026-02-06 16:08:35,145 basehttp 51857 133590620264128 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:08:55,710 basehttp 51857 133590620264128 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:08:56,418 basehttp 51857 133590503376576 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-06 16:08:56,837 basehttp 51857 133590620264128 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:08:57,266 basehttp 51857 133590503376576 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-06 16:08:57,939 basehttp 51857 133590609774272 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-06 16:08:57,988 basehttp 51857 133590478198464 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-06 16:09:02,983 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 16:09:05,086 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 298
+INFO 2026-02-06 16:23:09,093 basehttp 51857 133590620264128 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:23:09,428 basehttp 51857 133590620264128 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:23:33,021 basehttp 51857 133590620264128 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:23:34,303 basehttp 51857 133590609774272 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-06 16:23:35,021 basehttp 51857 133590609774272 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-06 16:23:35,070 basehttp 51857 133590620264128 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:23:35,573 basehttp 51857 133590478198464 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-06 16:23:35,617 basehttp 51857 133590503376576 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-06 16:23:41,163 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 16:23:42,958 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 296
+INFO 2026-02-06 16:23:58,091 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 298
+INFO 2026-02-06 16:24:50,600 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 16:24:52,052 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 673
+INFO 2026-02-06 16:25:09,565 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 669
+INFO 2026-02-06 16:25:18,365 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 16:25:19,756 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 16:25:39,353 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 16:25:50,652 basehttp 51857 133590620264128 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 789
+WARNING 2026-02-06 16:26:08,902 log 51857 133590620264128 Not Found: /Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:26:08,907 basehttp 51857 133590620264128 "GET /Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 4401
+INFO 2026-02-06 16:26:34,437 basehttp 51857 133590528554688 "OPTIONS /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 0
+INFO 2026-02-06 16:26:34,447 basehttp 51857 133590494983872 "OPTIONS /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 0
+INFO 2026-02-06 16:26:34,450 basehttp 51857 133590486591168 "OPTIONS /Facturations/Fournisseurs/stats/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 16:26:34,451 basehttp 51857 133590511769280 "OPTIONS /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 0
+INFO 2026-02-06 16:26:34,451 basehttp 51857 133590520161984 "OPTIONS /Facturations/Fournisseurs/stats/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 16:26:34,450 basehttp 51857 133589924574912 "OPTIONS /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 0
+INFO 2026-02-06 16:26:35,148 basehttp 51857 133589916182208 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+INFO 2026-02-06 16:26:35,167 basehttp 51857 133589907789504 "GET /Facturations/Fournisseurs/stats/?entreprise_id=343 HTTP/1.1" 200 83
+INFO 2026-02-06 16:26:35,277 basehttp 51857 133589916182208 "GET /Facturations/Fournisseurs/stats/?entreprise_id=343 HTTP/1.1" 200 83
+INFO 2026-02-06 16:26:35,745 basehttp 51857 133589899396800 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+INFO 2026-02-06 16:26:35,859 basehttp 51857 133589916182208 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+INFO 2026-02-06 16:26:35,994 basehttp 51857 133589899396800 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+INFO 2026-02-06 16:27:07,870 basehttp 51857 133589899396800 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:27:07,891 basehttp 51857 133590511769280 "OPTIONS /api/profile/ HTTP/1.1" 200 0
+WARNING 2026-02-06 16:27:07,902 log 51857 133589899396800 Forbidden: /api/profile/
+WARNING 2026-02-06 16:27:07,903 basehttp 51857 133589899396800 "GET /api/profile/ HTTP/1.1" 403 58
+INFO 2026-02-06 16:27:08,488 basehttp 51857 133589899396800 "GET /api/get_role?user_id=402&entreprise_id=343 HTTP/1.1" 301 0
+WARNING 2026-02-06 16:27:08,512 log 51857 133589916182208 Forbidden: /api/get_role/
+WARNING 2026-02-06 16:27:08,513 basehttp 51857 133589916182208 "GET /api/get_role/?user_id=402&entreprise_id=343 HTTP/1.1" 403 58
+WARNING 2026-02-06 16:27:08,562 log 51857 133589916182208 Forbidden: /api/entreprises/
+WARNING 2026-02-06 16:27:08,563 basehttp 51857 133589916182208 "GET /api/entreprises/?email=benaaitona%40gmail.com HTTP/1.1" 403 58
+WARNING 2026-02-06 16:27:09,066 log 51857 133589916182208 Forbidden: /api/entreprises/
+WARNING 2026-02-06 16:27:09,067 basehttp 51857 133589916182208 "GET /api/entreprises/?email=benaaitona%40gmail.com HTTP/1.1" 403 58
+INFO 2026-02-06 16:27:34,250 basehttp 51857 133589916182208 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+INFO 2026-02-06 16:27:34,251 basehttp 51857 133589907789504 "GET /Facturations/Fournisseurs/stats/?entreprise_id=343 HTTP/1.1" 200 83
+INFO 2026-02-06 16:27:34,356 basehttp 51857 133589907789504 "GET /Facturations/Fournisseurs/stats/?entreprise_id=343 HTTP/1.1" 200 83
+INFO 2026-02-06 16:27:34,802 basehttp 51857 133589899396800 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+INFO 2026-02-06 16:27:34,909 basehttp 51857 133589907789504 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+INFO 2026-02-06 16:27:35,018 basehttp 51857 133589899396800 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+INFO 2026-02-06 16:27:37,466 basehttp 51857 133589899396800 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:27:37,510 basehttp 51857 133590511769280 "OPTIONS /api/profile/ HTTP/1.1" 200 0
+WARNING 2026-02-06 16:27:37,518 log 51857 133589899396800 Forbidden: /api/profile/
+WARNING 2026-02-06 16:27:37,520 basehttp 51857 133589899396800 "GET /api/profile/ HTTP/1.1" 403 58
+WARNING 2026-02-06 16:27:38,069 log 51857 133589916182208 Forbidden: /api/get_role/
+WARNING 2026-02-06 16:27:38,070 basehttp 51857 133589916182208 "GET /api/get_role/?user_id=402&entreprise_id=343 HTTP/1.1" 403 58
+WARNING 2026-02-06 16:27:38,116 log 51857 133589916182208 Forbidden: /api/entreprises/
+WARNING 2026-02-06 16:27:38,117 basehttp 51857 133589916182208 "GET /api/entreprises/?email=benaaitona%40gmail.com HTTP/1.1" 403 58
+INFO 2026-02-06 16:27:38,146 basehttp 51857 133589907789504 "GET /Facturations/Fournisseurs/stats/?entreprise_id=343 HTTP/1.1" 200 83
+INFO 2026-02-06 16:27:38,147 basehttp 51857 133589899396800 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+INFO 2026-02-06 16:27:38,238 basehttp 51857 133589916182208 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+INFO 2026-02-06 16:27:38,383 basehttp 51857 133589907789504 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+INFO 2026-02-06 16:27:38,478 basehttp 51857 133589916182208 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343& HTTP/1.1" 200 34
+WARNING 2026-02-06 16:27:38,628 log 51857 133589916182208 Forbidden: /api/entreprises/
+WARNING 2026-02-06 16:27:38,633 basehttp 51857 133589916182208 "GET /api/entreprises/?email=benaaitona%40gmail.com HTTP/1.1" 403 58
+INFO 2026-02-06 16:27:38,679 basehttp 51857 133589891004096 "GET /Facturations/Fournisseurs/stats/?entreprise_id=343 HTTP/1.1" 200 83
+INFO 2026-02-06 16:27:55,489 basehttp 51857 133590511769280 "OPTIONS /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343&?search=benaaitona%40gmail.com HTTP/1.1" 200 0
+INFO 2026-02-06 16:27:55,592 basehttp 51857 133589891004096 "GET /Facturations/Fournisseurs/get_fournisseurs/?entreprise_id=343&?search=benaaitona%40gmail.com HTTP/1.1" 200 34
+INFO 2026-02-06 16:28:12,837 basehttp 51857 133590511769280 "OPTIONS /Facturations/Fournisseurs/create/?entreprise_id=343 HTTP/1.1" 200 0
+INFO 2026-02-06 16:28:13,040 basehttp 51857 133589891004096 "POST /Facturations/Fournisseurs/create/?entreprise_id=343 HTTP/1.1" 201 507
+INFO 2026-02-06 16:28:13,156 basehttp 51857 133589891004096 "GET /Facturations/Fournisseurs/stats/?entreprise_id=343 HTTP/1.1" 200 85
+INFO 2026-02-06 16:28:36,216 basehttp 51857 133590620264128 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 797
+WARNING 2026-02-06 16:28:51,528 log 51857 133590620264128 Not Found: /Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:28:51,531 basehttp 51857 133590620264128 "GET /Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 4401
+WARNING 2026-02-06 16:29:04,464 log 51857 133590620264128 Not Found: /Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:29:04,466 basehttp 51857 133590620264128 "GET /Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 4401
+INFO 2026-02-06 16:29:19,155 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 16:29:20,839 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 16:29:40,786 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 16:29:43,814 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 669
+INFO 2026-02-06 16:30:04,156 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 16:30:05,814 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 296
+INFO 2026-02-06 16:30:17,154 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 16:30:25,233 basehttp 51857 133590620264128 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 16:30:26,786 basehttp 51857 133590620264128 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 669
+INFO 2026-02-06 16:30:33,916 basehttp 51857 133590620264128 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 16:30:35,502 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 296
+INFO 2026-02-06 16:30:50,760 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 16:31:02,482 basehttp 51857 133590620264128 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 296
+INFO 2026-02-06 16:34:54,268 basehttp 51857 133589891004096 "GET /api/csrf/ HTTP/1.1" 200 115
+WARNING 2026-02-06 16:35:01,284 log 51857 133590511769280 Not Found: /api/validate-token/
+WARNING 2026-02-06 16:35:01,285 basehttp 51857 133590511769280 "GET /api/validate-token/ HTTP/1.1" 404 17466
+INFO 2026-02-06 16:35:03,872 basehttp 51857 133589891004096 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:41:58,714 basehttp 51857 133590511769280 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:41:59,446 basehttp 51857 133589891004096 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-06 16:41:59,967 basehttp 51857 133589891004096 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:42:00,393 basehttp 51857 133590511769280 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-06 16:42:00,513 basehttp 51857 133589891004096 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-06 16:42:00,985 basehttp 51857 133589907789504 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-06 16:42:07,686 basehttp 51857 133589891004096 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 793
+INFO 2026-02-06 16:42:14,203 basehttp 51857 133589891004096 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 16:42:15,522 basehttp 51857 133589891004096 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 298
+INFO 2026-02-06 16:42:29,342 basehttp 51857 133589891004096 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 16:44:17,766 basehttp 51857 133589907789504 "GET /api/csrf/ HTTP/1.1" 200 115
+WARNING 2026-02-06 16:44:17,860 log 51857 133589891004096 Not Found: /api/validate-token/
+WARNING 2026-02-06 16:44:17,863 basehttp 51857 133589891004096 "GET /api/validate-token/ HTTP/1.1" 404 17466
+INFO 2026-02-06 16:44:18,206 basehttp 51857 133589907789504 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:44:37,443 basehttp 51857 133589907789504 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:44:38,228 basehttp 51857 133589891004096 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-06 16:44:38,746 basehttp 51857 133589907789504 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 16:44:39,696 basehttp 51857 133589891004096 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-06 16:44:39,784 basehttp 51857 133589907789504 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-06 16:44:40,574 basehttp 51857 133590511769280 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-06 16:44:52,098 basehttp 51857 133589907789504 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 16:44:53,977 basehttp 51857 133589907789504 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 16:45:12,145 basehttp 51857 133589907789504 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 296
+INFO 2026-02-06 16:45:19,192 basehttp 51857 133589907789504 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 296
+INFO 2026-02-06 16:45:24,778 basehttp 51857 133589907789504 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 16:45:29,542 basehttp 51857 133589907789504 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 16:45:36,741 basehttp 51857 133589907789504 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 16:45:38,314 basehttp 51857 133589907789504 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 669
+INFO 2026-02-06 16:46:01,443 basehttp 51857 133589907789504 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 669
+INFO 2026-02-06 16:46:22,019 basehttp 51857 133589907789504 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 673
+INFO 2026-02-06 16:46:32,430 basehttp 51857 133589907789504 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 673
+INFO 2026-02-06 16:46:39,437 basehttp 51857 133589907789504 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 16:46:41,169 basehttp 51857 133589907789504 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 296
+INFO 2026-02-06 16:47:05,272 basehttp 51857 133589907789504 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 16:47:07,352 basehttp 51857 133589907789504 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 673
+INFO 2026-02-06 16:47:15,926 basehttp 51857 133589907789504 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 16:47:17,163 basehttp 51857 133589907789504 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 298
+INFO 2026-02-06 16:47:25,534 basehttp 51857 133589907789504 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 16:47:27,110 basehttp 51857 133589907789504 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 669
+INFO 2026-02-06 16:52:07,400 basehttp 51857 133589907789504 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 789
+INFO 2026-02-06 16:52:23,441 basehttp 51857 133589907789504 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 789
+WARNING 2026-02-06 16:52:37,092 log 51857 133589907789504 Not Found: /Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:52:37,092 basehttp 51857 133589907789504 "GET /Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 4401
+WARNING 2026-02-06 16:52:39,184 log 51857 133589907789504 Not Found: /Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:52:39,189 basehttp 51857 133589907789504 "GET /Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 4401
+WARNING 2026-02-06 16:54:15,072 log 51857 133589907789504 Not Found: /Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:54:15,102 basehttp 51857 133589907789504 "GET /Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 4401
+WARNING 2026-02-06 16:54:35,719 log 51857 133589907789504 Not Found: /Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:54:35,720 basehttp 51857 133589907789504 "GET /Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 4401
+WARNING 2026-02-06 16:54:54,076 log 51857 133589907789504 Not Found: /Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:54:54,081 basehttp 51857 133589907789504 "GET /Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 4401
+WARNING 2026-02-06 16:54:56,300 log 51857 133589907789504 Not Found: /Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:54:56,300 basehttp 51857 133589907789504 "GET /Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 4401
+WARNING 2026-02-06 16:56:15,825 log 51857 133589907789504 Not Found: /api/Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:56:15,826 basehttp 51857 133589907789504 "GET /api/Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 17529
+WARNING 2026-02-06 16:56:18,938 log 51857 133589907789504 Not Found: /api/Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:56:18,939 basehttp 51857 133589907789504 "GET /api/Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 17529
+WARNING 2026-02-06 16:56:20,418 log 51857 133589907789504 Not Found: /api/Relives_bancaires/get_relives/
+WARNING 2026-02-06 16:56:20,498 basehttp 51857 133589907789504 "GET /api/Relives_bancaires/get_relives/?entreprise_id=343 HTTP/1.1" 404 17529
+INFO 2026-02-06 16:56:48,546 basehttp 51857 133589907789504 "GET /api/get_relives/?entreprise_id=343 HTTP/1.1" 200 753
+INFO 2026-02-06 16:58:51,896 basehttp 51857 133589907789504 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 16:58:53,763 basehttp 51857 133589907789504 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 16:59:10,201 basehttp 51857 133589907789504 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 16:59:22,373 basehttp 51857 133589907789504 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 16:59:24,077 basehttp 51857 133589907789504 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 673
+INFO 2026-02-06 16:59:38,214 basehttp 51857 133589907789504 "GET /api/get_relives/?entreprise_id=343 HTTP/1.1" 200 753
+INFO 2026-02-06 16:59:57,976 basehttp 51857 133589907789504 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 17:00:03,697 basehttp 51857 133589907789504 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 17:00:05,332 basehttp 51857 133589907789504 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 17:00:17,035 basehttp 51857 133589907789504 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 793
+INFO 2026-02-06 22:19:50,499 autoreload 40695 131818959906624 Watching for file changes with StatReloader
+ERROR 2026-02-06 22:46:35,597 log 40695 131818252191424 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+ERROR 2026-02-06 22:46:35,597 log 40695 131818243798720 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+WARNING 2026-02-06 22:46:35,610 basehttp 40695 131818252191424 "GET /api/csrf/ HTTP/1.1" 400 93474
+WARNING 2026-02-06 22:46:35,611 basehttp 40695 131818243798720 "GET /api/csrf/ HTTP/1.1" 400 93474
+ERROR 2026-02-06 22:46:55,395 log 40695 131818243798720 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+WARNING 2026-02-06 22:46:55,397 basehttp 40695 131818243798720 "GET /api/csrf/ HTTP/1.1" 400 93474
+ERROR 2026-02-06 22:46:55,416 log 40695 131818252191424 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+WARNING 2026-02-06 22:46:55,417 basehttp 40695 131818252191424 "GET /api/csrf/ HTTP/1.1" 400 93474
+ERROR 2026-02-06 22:46:56,373 log 40695 131818252191424 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+WARNING 2026-02-06 22:46:56,375 basehttp 40695 131818252191424 "POST /api/login/ HTTP/1.1" 400 93642
+ERROR 2026-02-06 22:46:57,080 log 40695 131818252191424 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+WARNING 2026-02-06 22:46:57,081 basehttp 40695 131818252191424 "GET /api/csrf/ HTTP/1.1" 400 93474
+ERROR 2026-02-06 22:47:26,223 log 40695 131818243798720 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+ERROR 2026-02-06 22:47:26,239 log 40695 131818252191424 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+WARNING 2026-02-06 22:47:26,240 basehttp 40695 131818243798720 "GET /api/csrf/ HTTP/1.1" 400 93474
+WARNING 2026-02-06 22:47:26,241 basehttp 40695 131818252191424 "GET /api/csrf/ HTTP/1.1" 400 93474
+ERROR 2026-02-06 22:47:26,917 log 40695 131818252191424 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+WARNING 2026-02-06 22:47:26,937 basehttp 40695 131818252191424 "POST /api/login/ HTTP/1.1" 400 93642
+ERROR 2026-02-06 22:47:27,460 log 40695 131818252191424 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+WARNING 2026-02-06 22:47:27,461 basehttp 40695 131818252191424 "GET /api/csrf/ HTTP/1.1" 400 93474
+ERROR 2026-02-06 23:03:54,459 log 40695 131818252191424 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+WARNING 2026-02-06 23:03:54,461 basehttp 40695 131818252191424 "GET / HTTP/1.1" 400 95884
+ERROR 2026-02-06 23:03:55,232 log 40695 131818252191424 Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/utils/deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/middleware/common.py", line 48, in process_request
+    host = request.get_host()
+  File "/home/hkev/ClarisApp/venv/lib/python3.13/site-packages/django/http/request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'gantleted-unbreathed-jamir.ngrok-free.dev'. You may need to add 'gantleted-unbreathed-jamir.ngrok-free.dev' to ALLOWED_HOSTS.
+WARNING 2026-02-06 23:03:55,233 basehttp 40695 131818252191424 "GET /favicon.ico HTTP/1.1" 400 95693
+INFO 2026-02-06 23:05:11,618 autoreload 40695 131818959906624 /home/hkev/ClarisApp/Backend/config/settings.py changed, reloading.
+INFO 2026-02-06 23:05:16,116 autoreload 67777 127537925605184 Watching for file changes with StatReloader
+INFO 2026-02-06 23:05:28,086 autoreload 68063 124319799400256 Watching for file changes with StatReloader
+INFO 2026-02-06 23:06:28,287 basehttp 68063 124319092393664 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 23:06:28,298 basehttp 68063 124319100786368 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 23:06:29,693 basehttp 68063 124319100786368 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-06 23:06:30,401 basehttp 68063 124319100786368 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 23:06:31,049 basehttp 68063 124319092393664 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-06 23:06:31,133 basehttp 68063 124319081903808 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-06 23:06:31,220 basehttp 68063 124319073511104 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-06 23:06:39,929 basehttp 68063 124319092393664 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 23:06:42,357 basehttp 68063 124319092393664 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 296
+INFO 2026-02-06 23:06:50,630 basehttp 68063 124319092393664 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 23:07:20,524 basehttp 68063 124319092393664 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 23:07:29,768 basehttp 68063 124319092393664 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 23:07:31,413 basehttp 68063 124319092393664 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 673
+INFO 2026-02-06 23:07:49,023 basehttp 68063 124319092393664 "GET /Achats/get_achats/?entreprise_id=343 HTTP/1.1" 200 797
+INFO 2026-02-06 23:08:07,694 basehttp 68063 124319092393664 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 23:08:09,569 basehttp 68063 124319092393664 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 673
+INFO 2026-02-06 23:08:46,533 basehttp 68063 124319092393664 "GET /api/dashboard/flux-tresorerie/?period=historic&entreprise_id=343 HTTP/1.1" 200 156
+INFO 2026-02-06 23:08:51,421 basehttp 68063 124319092393664 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-06 23:08:53,012 basehttp 68063 124319092393664 "GET /api/dashboard/flux-tresorerie/?period=7days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-06 23:08:54,463 basehttp 68063 124319092393664 "GET /api/dashboard/flux-tresorerie/?period=historic&entreprise_id=343 HTTP/1.1" 200 156
+INFO 2026-02-06 23:10:24,531 basehttp 68063 124319092393664 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 23:10:31,262 basehttp 68063 124319092393664 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 669
+INFO 2026-02-06 23:10:38,327 basehttp 68063 124319092393664 "GET /Facturations/Factures/get_factures/?entreprise_id=343 HTTP/1.1" 200 1057
+INFO 2026-02-06 23:10:40,039 basehttp 68063 124319092393664 "GET /Facturations/Factures/pdf_urls/?entreprise_id=343 HTTP/1.1" 200 669
+INFO 2026-02-06 23:11:07,697 basehttp 68063 124319092393664 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-06 23:11:09,893 basehttp 68063 124319092393664 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 296
+WARNING 2026-02-06 23:11:14,399 log 68063 124319100786368 Not Found: /
+WARNING 2026-02-06 23:11:14,400 basehttp 68063 124319100786368 "GET / HTTP/1.1" 404 4303
+WARNING 2026-02-06 23:11:14,892 log 68063 124319100786368 Not Found: /favicon.ico
+WARNING 2026-02-06 23:11:14,893 basehttp 68063 124319100786368 "GET /favicon.ico HTTP/1.1" 404 4354
+INFO 2026-02-06 23:11:20,172 basehttp 68063 124319092393664 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 294
+INFO 2026-02-06 23:11:51,279 basehttp 68063 124319092393664 "GET /api/get_relives/?entreprise_id=343 HTTP/1.1" 200 753
+INFO 2026-02-06 23:12:27,013 basehttp 68063 124319092393664 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 23:12:27,502 basehttp 68063 124319073511104 "POST /api/logout/ HTTP/1.1" 200 53
+INFO 2026-02-06 23:12:27,846 basehttp 68063 124319073511104 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 23:12:29,230 basehttp 68063 124319073511104 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 23:12:31,828 basehttp 68063 124319073511104 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 23:14:23,717 autoreload 73730 138335932827456 Watching for file changes with StatReloader
+INFO 2026-02-06 23:14:57,084 basehttp 73730 138335227430592 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 23:14:58,247 basehttp 73730 138335235823296 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-06 23:14:58,822 basehttp 73730 138335235823296 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 23:14:59,763 basehttp 73730 138335227430592 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-06 23:14:59,808 basehttp 73730 138335208548032 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-06 23:14:59,877 basehttp 73730 138335216940736 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-06 23:15:25,364 basehttp 73730 138335227430592 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-06 23:15:25,390 basehttp 73730 138335235823296 "POST /api/logout/ HTTP/1.1" 200 53
+INFO 2026-02-06 23:15:25,727 basehttp 73730 138335235823296 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-08 18:35:49,197 autoreload 138279 127483485611840 Watching for file changes with StatReloader
+INFO 2026-02-08 18:37:15,673 basehttp 138279 127482789361344 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-08 18:37:15,803 basehttp 138279 127482789361344 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-08 18:37:44,172 basehttp 138279 127482789361344 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-08 18:37:45,921 basehttp 138279 127482789361344 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-08 18:37:46,199 basehttp 138279 127482789361344 "GET /api/csrf/ HTTP/1.1" 200 115
+WARNING 2026-02-08 18:37:46,420 log 138279 127482789361344 Forbidden: /api/dashboard/ventes/
+WARNING 2026-02-08 18:37:46,421 basehttp 138279 127482789361344 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 403 58
+WARNING 2026-02-08 18:37:46,431 log 138279 127482778871488 Forbidden: /api/dashboard/flux-tresorerie/
+WARNING 2026-02-08 18:37:46,431 basehttp 138279 127482778871488 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 403 58
+WARNING 2026-02-08 18:37:46,435 log 138279 127482770478784 Forbidden: /api/dashboard/achats/
+WARNING 2026-02-08 18:37:46,436 basehttp 138279 127482770478784 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 403 58
+WARNING 2026-02-08 18:37:48,028 log 138279 127482789361344 Forbidden: /api/dashboard/flux-tresorerie/
+WARNING 2026-02-08 18:37:48,028 basehttp 138279 127482789361344 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 403 58
+INFO 2026-02-08 18:39:09,674 autoreload 138279 127483485611840 /home/hkev/ClarisApp/Backend/config/settings.py changed, reloading.
+INFO 2026-02-08 18:39:27,279 autoreload 140339 129013628204864 Watching for file changes with StatReloader
+WARNING 2026-02-08 18:39:33,879 log 140339 129012929132224 Forbidden: /api/dashboard/flux-tresorerie/
+WARNING 2026-02-08 18:39:33,879 basehttp 140339 129012929132224 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 403 58
+WARNING 2026-02-08 18:39:35,239 log 140339 129012929132224 Forbidden: /api/dashboard/flux-tresorerie/
+WARNING 2026-02-08 18:39:35,240 basehttp 140339 129012929132224 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 403 58
+WARNING 2026-02-08 18:39:36,605 log 140339 129012929132224 Forbidden: /api/dashboard/flux-tresorerie/
+WARNING 2026-02-08 18:39:36,605 basehttp 140339 129012929132224 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 403 58
+INFO 2026-02-08 18:39:39,392 basehttp 140339 129012929132224 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-08 18:39:39,434 basehttp 140339 129012919690944 "POST /api/logout/ HTTP/1.1" 200 53
+INFO 2026-02-08 18:39:39,534 basehttp 140339 129012929132224 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-08 18:39:51,914 basehttp 140339 129012929132224 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-08 18:39:53,228 basehttp 140339 129012919690944 "POST /api/login/ HTTP/1.1" 200 362
+INFO 2026-02-08 18:39:54,081 basehttp 140339 129012919690944 "GET /api/dashboard/flux-tresorerie/?period=30days&entreprise_id=343 HTTP/1.1" 200 87
+INFO 2026-02-08 18:39:54,214 basehttp 140339 129012929132224 "GET /api/csrf/ HTTP/1.1" 200 115
+INFO 2026-02-08 18:39:54,482 basehttp 140339 129012697396928 "GET /api/dashboard/achats/?entreprise_id=343 HTTP/1.1" 200 197
+INFO 2026-02-08 18:39:54,576 basehttp 140339 129012911298240 "GET /api/dashboard/ventes/?entreprise_id=343 HTTP/1.1" 200 133
+INFO 2026-02-08 18:40:03,755 basehttp 140339 129012929132224 "GET /Facturations/Devis/get_devis/?entreprise_id=343 HTTP/1.1" 200 348
+INFO 2026-02-08 18:40:05,833 basehttp 140339 129012929132224 "GET /Facturations/Devis/635/get_pdf/?entreprise_id=343 HTTP/1.1" 200 296

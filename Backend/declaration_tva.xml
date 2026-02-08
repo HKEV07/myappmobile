@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DeclarationReleveDeduction>
+  <identifiantFiscal>1668594</identifiantFiscal>
+  <annee>2025</annee>
+  <periode>10</periode>
+  <regime>1</regime>
+  <releveDeductions>
+    <rd>
+      <ord>1</ord>
+      <num>FA-VEN-2025-001</num>
+      <des>Achats</des>
+      <mht>350.00</mht>
+      <tva>70.00</tva>
+      <ttc>420.00</ttc>
+      <refF>
+        <if>3300624</if>
+        <nom>Client A</nom>
+        <ice>123456789000</ice>
+      </refF>
+      <tx>20</tx>
+      <prorata>100</prorata>
+      <mp>
+        <id>1</id>
+      </mp>
+      <dpai>2025-10-22</dpai>
+      <dfac>2025-10-22</dfac>
+    </rd>
+  </releveDeductions>
+</DeclarationReleveDeduction>
